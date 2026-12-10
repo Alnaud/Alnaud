@@ -67,6 +67,8 @@
 I'm open to **internships**, **collaborations** and conversations about **African tech**.
 
 <p>
+  <a href="https://www.linkedin.com/in/mugisha-arnold"><img src="https://img.shields.io/badge/LinkedIn-Mugisha%20Arnold-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mugishaarnold12@gmail.com"><img src="https://img.shields.io/badge/Email-mugishaarnold12%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://enkingi.shop"><img src="https://img.shields.io/badge/Website-enkingi.shop-2f6b3a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
